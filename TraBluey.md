@@ -1,85 +1,46 @@
-Privacy Policy for TraBluey
-Last updated: December 1, 2026
+# TraBluey privacy policy
 
-This Privacy Policy describes how we collect, use, and share information when you use the TraBluey mobile game (“the Game”). TraBluey is intended for all ages.
+Last updated: 13 December 2026 · applies to TraBluey for Android until updated
 
-1. Developer Contact
-If you have any questions about this Privacy Policy or our data practices, please contact us at:
-Email: trabluey@gmail.com
+## What TraBluey is
 
-2. Information We Collect
-We collect only limited information necessary to operate the Game, show advertisements, and provide the TraBluey creature features.
+TraBluey is a game for children and adults. Squishy jelly creatures, the TraBlueys, live in a room that is the phone's screen: tilting the phone rolls them, a finger pokes them, they hop, eat peas, sing and fall asleep at night. Players make their own TraBlueys and earn hops, the game's own points, to spend in its shop on toys and room items. Players can open a portal to a phone or tablet right next to them and send a TraBluey through it, so TraBlueys travel from device to device and collect stamps and ready-made messages on the way.
 
-Information collected automatically:
-- Device information (device model, operating system version, language)
-- Advertising ID (Google Advertising ID / AAID)
-- App interactions and gameplay progress (challenge completion, hops balance, basic usage statistics)
-- Crash logs and diagnostic data
-- Approximate location derived from IP address (for ad serving and fraud prevention)
+## The short version
 
-TraBluey creature data:
-- Inaccurate geo location: When a TraBluey creature is active, we may record an inaccurate or approximate location (for example, derived from IP address or coarse device location) solely to create a travel history for that creature. This location data is attached to the virtual creature, not to a user account or personal identity.
-- Simple text messages: Players may optionally add short text messages to a TraBluey creature. These messages travel with the creature between devices and are displayed to other players who encounter it.
+- TraBluey has no accounts, no ads, no analytics and no crash reporting. We, the developer, receive no data about you.
+- Your TraBlueys, settings and hops are kept on your device.
+- When you open a portal, the game sends a TraBluey and a first name to the phones right next to you that also opened one, and to nobody else.
 
-We do not collect names, email addresses, precise location, contacts, photos, or other personal information unless you voluntarily provide it when contacting us or when adding text to a TraBluey.
+## What is stored on your device
 
-3. TraBluey Creatures (Traveling Creatures)
-Players can create a TraBluey creature that can travel between devices. While traveling, the creature may collect:
-- An inaccurate location history (used only to show a travel path on a world map when the creature returns to the original device)
-- Short text messages added by players who encounter it
+The TraBlueys you make or receive, your settings, your hops, the items you bought in the game's shop, and the state of the room. They are encrypted with a key that never leaves the device, and they are not copied to any backup or to a new device. Deleting a TraBluey in the game or uninstalling the app deletes this data from the device.
 
-When the creature returns to the creating device, the player can view its travel history on a world map and read the collected messages. This feature is designed for fun and discovery. Location data is approximate/inaccurate and is used only for the creature’s travel history. Messages are user-generated content and may be visible to other players.
+## What is sent through portals
 
-4. In-Game Currency (“Hops”)
-Players can earn a virtual currency called “hops” by playing the Game. Hops can be spent on in-game features. Hops have no real-world value and cannot be transferred or exchanged for real money.
+A portal opens only when a player holds a finger on the room's floor. Portals link only to phones and tablets nearby whose players opened a portal too. While they are linked, the game sends to those devices:
 
-In future versions, we may offer the ability to purchase hops with real currency through Google Play’s in-app purchase system. Any such purchases will be processed by Google and subject to Google’s terms and privacy policy.
+- **A first name** shown on their portal. The game picks a random first name from its own list; a player can draw another one in Settings. A grown-up can also type one there (letters only, at most 12, filtered): the game first asks for a year of birth, checks it on the device, and neither keeps nor sends it. The device's own name is never sent.
+- **An id and a colour** for the device. From the version after 0.1.0 the id is made from the device's Android ID by a one-way calculation: it can't be turned back into the Android ID, stays the same after reinstalling the game, and is not linked to the person. (Version 0.1.0 used a random id.) It is not a hardware id.
+- **A TraBluey**, when the player sends one: its colour, shape, size, voice, made-up name, coloured spots and the list of the ids of the devices it has visited. The device that receives it keeps it. It can carry a message the player picked from the game's own list (such as "Good night!"); nobody can write their own words.
 
-5. Advertising
-The Game shows a limited number of advertisements through Google’s advertising services (such as Google AdMob). These services may collect and use the Advertising ID and other non-personal device information to serve relevant ads and measure ad performance. Ads are designed to be compliant with Google’s policies and appropriate for all ages.
+Devices connect directly through Google Play services' Nearby Connections, Wi-Fi Direct, Bluetooth or the home Wi-Fi network, and every link is encrypted with a new key. Nothing is sent over the internet. Nearby Connections is provided by Google Play services, which Google operates under its [privacy policy](https://policies.google.com/privacy).
 
-You can opt out of personalized advertising by adjusting your device’s advertising settings or visiting Google’s Ads Settings.
+## Permissions
 
-6. How We Use Information
-We use the information we collect to:
-- Provide and improve the Game
-- Display advertisements
-- Enable TraBluey creature travel, travel history maps, and message collection
-- Analyze gameplay to fix bugs and improve features
-- Prevent fraud and abuse
-- Comply with legal obligations
+- **Nearby devices, Bluetooth and Wi-Fi:** to find and link the phones of a portal.
+- **Location (Android 12 and older only):** those Android versions allow a Wi-Fi Direct or Bluetooth search only with this permission. TraBluey never reads or stores your location.
+- **Internet and local network:** to connect to other devices on the same home Wi-Fi. Nothing is sent to the internet.
+- **Vibration:** a small buzz when a TraBluey bumps the glass. You can switch it off in Settings.
 
-Location data associated with TraBluey creatures is used solely to generate the travel history shown on the world map. Text messages are used solely to display the messages collected by the creature.
+## Children
 
-7. Sharing of Information
-We do not sell personal or sensitive user data.
+TraBluey is made for children and adults. We do not collect personal information from anyone, including children. Grown-ups can see and change the player name in Settings at any time.
 
-We share limited information with the following third parties solely to provide the Game’s functionality:
-- Google (for advertising via AdMob, crash reporting, and analytics if used)
-- Other service providers that process data on our behalf under strict confidentiality obligations (for example, to store and transfer TraBluey creature data between devices)
+## Changes
 
-We may also share information if required by law or to protect the rights and safety of users.
+If a later version adds anything that changes this, for example ads or a service that helps TraBlueys find their way home, we will update this page before that version is released and change the date above.
 
-User-generated text attached to TraBluey creatures is shared with other players who encounter the creature as part of the core feature.
+## Contact
 
-8. Children’s Privacy
-TraBluey is intended for all ages, including children. We do not knowingly collect personal information from children under the age of 13 (or the applicable age in your jurisdiction) beyond what is necessary for the Game to function, to show limited age-appropriate advertisements, and to support the TraBluey creature features. We do not require children to create accounts. Parents should supervise their children’s use of the message feature.
-
-9. Data Security
-We use reasonable technical and organizational measures to protect the information we process. Data transmitted by the Game is protected using modern encryption (HTTPS). However, no method of transmission or storage is 100% secure.
-
-10. Data Retention
-Gameplay progress, hops balances, and TraBluey creature data (including travel history and messages) are retained only as long as needed to provide the feature. When a creature’s travel is complete or the player deletes it, associated location history and messages are deleted. Diagnostic and advertising-related data is retained for a limited period consistent with Google’s practices and then deleted or anonymized.
-
-11. Your Rights and Choices
-Depending on your location, you may have rights to access, correct, or delete your data. Because we collect minimal personal information and do not require accounts, most data is automatically removed when you uninstall the Game or delete a TraBluey creature.
-
-You can reset your Advertising ID or limit ad tracking in your device settings.
-
-12. Changes to This Privacy Policy
-We may update this Privacy Policy from time to time. We will notify you of significant changes by updating the “Last updated” date and, where required, through an in-app notice.
-
-13. Contact Us
-For privacy-related questions or requests, please contact us at trabluey@gmail.com.
-
-By using TraBluey, you agree to the collection and use of information in accordance with this Privacy Policy.
+Questions about privacy: trabluey@gmail.com
