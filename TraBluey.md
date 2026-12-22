@@ -1,6 +1,6 @@
 # TraBluey privacy policy
 
-Effective 17 December 2026 · applies to TraBluey for Android 0.2.0 and later until updated
+Effective 18 December 2026 · applies to TraBluey for Android 0.4.0 and later until updated
 
 ## What TraBluey is
 
@@ -8,10 +8,11 @@ TraBluey is a game for children and adults. Squishy jelly creatures, the TraBlue
 
 ## The short version
 
-- TraBluey has no accounts. Nobody signs in, and the game sends nothing to us, the developer.
+- TraBluey has no accounts and no analytics. Nobody signs in, and we never ask for a name, an e-mail address or a location.
 - One small advertising banner, from Google AdMob, shows on the start screen and in the game's shop, never while playing in the room. Everyone sees ads suitable for children and not based on what they do, unless the player told the game they are 18 or older.
 - Your TraBlueys, settings and hops are kept on your device.
-- When you open a portal, the game sends a TraBluey and a first name to the phones right next to you that also opened one, and to nobody else.
+- When you open a portal, the game sends a TraBluey and a first name to the phones right next to you that also opened one.
+- So that TraBlueys can make long journeys and find their way home, the game tells our server about each hop: the device's id, the TraBluey, and roughly where the hop happened (an area about 30 km across, worked out from the internet address, which is then forgotten). Never a name.
 
 ## What is stored on your device
 
@@ -37,22 +38,50 @@ Without Google Play services or an internet connection, or when consent is refus
 
 A portal opens only when a player holds a finger on the room's floor. Portals link only to phones and tablets nearby whose players opened a portal too. While they are linked, the game sends to those devices:
 
-- **A first name** shown on their portal. The game picks a random first name from its own list; a player can draw another one in Settings. A player who told the game they are 13 or older can also type one there (letters only, at most 12, filtered). The device's own name is never sent.
+- **A first name** shown on their portal. The game picks a random first name from its own list; a player can draw another one in Settings. A player aged 13 or over (by the year of birth below) can also type one there (letters only, at most 12, filtered). The device's own name is never sent.
 - **An id and a colour** for the device. The id is made from the device's Android ID by a one-way calculation: it can't be turned back into the Android ID, stays the same after reinstalling the game, and is not linked to the person. It is not a hardware id.
 - **A TraBluey**, when the player sends one: its colour, shape, size, voice, made-up name, coloured spots and the list of the ids of the devices it has visited. The device that receives it keeps it. It can carry a message the player picked from the game's own list (such as "Good night!"); nobody can write their own words.
 
-Devices connect directly through Google Play services' Nearby Connections, Wi-Fi Direct, Bluetooth or the home Wi-Fi network, and every link is encrypted with a new key. Nothing that goes through a portal is sent over the internet. Nearby Connections is provided by Google Play services, which Google operates under its [privacy policy](https://policies.google.com/privacy).
+Devices connect directly through Google Play services' Nearby Connections, Wi-Fi Direct, Bluetooth or the home Wi-Fi network, and every link is encrypted with a new key. Nothing is sent over the internet. Nearby Connections is provided by Google Play services, which Google operates under its [privacy policy](https://policies.google.com/privacy).
+
+## What our server receives, and why
+
+The server lets TraBlueys travel far and come home to the device that made them, and protects them from players who misbehave. When the game is online it sends:
+
+- **The device's id** (described above) and a key the game made for this installation, which signs every message so nobody else can send in the device's name.
+- **Each TraBluey that arrives** through a portal: the same details the portal sent (colour, shape, made-up name, spots, ids of the devices it visited, the game's ready-made messages). The server keeps the newest copy, so a TraBluey can come home.
+- **Which TraBlueys are on the device** (their ids), every 15 minutes while the game runs.
+- **A message a player blocked or reported as nasty**: which TraBluey brought it and on which trip, so a device reported by several others can be paused from journeys for 30 days.
+- **That the game refused a word a player typed**, never the word itself: after the third time in 30 days the device is paused from journeys for 30 days.
+
+**Roughly where:** the server looks up the internet address of the device reporting a hop in a table of areas about 30 km across, keeps only the area, and forgets the address. No internet address is stored or logged. The game never asks for, reads or sends the device's location. The table comes from [IP Geolocation by DB-IP](https://db-ip.com) (CC BY 4.0).
+
+**Not sent:** names of people or devices, the year of birth, the player's typed name, contacts, photos, or anything from other apps.
+
+Our server and Google's ads are separate: neither receives what the other does from the game.
+
+## Where the server is, and how the data is protected
+
+- The server runs on DigitalOcean in London, United Kingdom, under UK data protection law (UK GDPR). The EU recognises the UK's protection as adequate.
+- Every message travels encrypted (HTTPS), and the game accepts only our server's certificate.
+- The server's database and its backups are encrypted.
+
+## How long, and deleting it
+
+- Anything the server has not heard about for six months is deleted: a TraBluey nobody reported, a device that has not been online. Blocked or reported messages and refused words are forgotten after 30 days.
+- To have a device's data deleted at once, in Settings tap "Delete" beside "Travel data" (a grown-up answers a question first): its data, its key and the copies of the TraBlueys it made are deleted, and its id is removed from every other TraBluey's record on the server. Copies on other players' devices can't be reached by us; the id in them says nothing about the person.
+- Uninstalling the game deletes everything on the device. TraBlueys out travelling can still come home to it later on the same device.
 
 ## Permissions
 
 - **Nearby devices, Bluetooth and Wi-Fi:** to find and link the phones of a portal.
 - **Location (Android 12 and older only):** those Android versions allow a Wi-Fi Direct or Bluetooth search only with this permission. TraBluey never reads or stores your location.
-- **Internet and local network:** to connect to other devices on the same home Wi-Fi, and to load the ad banner, as described above.
+- **Internet and local network:** to connect to other devices on the same home Wi-Fi, to talk to our server, and to load the ad banner, as described above.
 - **Vibration:** a small buzz when a TraBluey bumps the glass. You can switch it off in Settings.
 
 ## Children
 
-TraBluey is made for children and adults. The game sends us no personal information about anyone, including children. Ads for anyone under 18, or of unknown age, are requested as directed at children, never personalised, from Google's ad service, which is certified for Google Play's Families programme. Grown-ups can see and change the player name in Settings at any time.
+TraBluey is made for children and adults. The server receives no name, contact or precise location from anyone, including children; the device id and an area about 30 km across are used only to let TraBlueys travel and come home. Ads for anyone under 18, or of unknown age, are requested as directed at children, never personalised, from Google's ad service, which is certified for Google Play's Families programme. Grown-ups can see and change the player name and the age group in Settings at any time.
 
 ## The website trabluey.com and donations
 
@@ -62,7 +91,7 @@ The "Support TraBluey" button on the website opens PayPal; nothing is sent to Pa
 
 ## Changes
 
-If a later version adds anything that changes this, for example a service that helps TraBlueys find their way home, we will update this page before that version is released and change the date above.
+If a later version changes anything on this page, we will update it before that version is released and change the date above.
 
 ## Contact
 
