@@ -1,10 +1,10 @@
 # TraBluey privacy policy
 
-Effective 18 December 2026 · applies to TraBluey for Android 0.4.0 and later until updated
+Effective 24 December 2026 · applies to TraBluey for Android 0.4.0 and later until updated
 
 ## What TraBluey is
 
-TraBluey is a game for children and adults. Squishy jelly creatures, the TraBlueys, live in a room that is the phone's screen: tilting the phone rolls them, a finger pokes them, they hop, eat peas, sing and fall asleep at night. Players make their own TraBlueys and earn hops, the game's own points, to spend in its shop on toys and room items. Players can open a portal to a phone or tablet right next to them and send a TraBluey through it, so TraBlueys travel from device to device and collect stamps and ready-made messages on the way.
+TraBluey is a game for children and adults. Squishy jelly creatures, the TraBlueys, live in a room that is the phone's screen: tilting the phone rolls them, a finger pokes them, they hop, eat peas, sing and fall asleep at night. Players make their own TraBlueys and earn hops, the game's own points, to spend in its shop on toys and room items. Players can open a portal to a phone or tablet right next to them and send a TraBluey through it, so TraBlueys travel from device to device and collect stamps and messages on the way.
 
 ## The short version
 
@@ -20,7 +20,7 @@ The TraBlueys you make or receive, your settings, your hops, the items you bough
 
 ## The age
 
-At the second start the game asks once for the player's year of birth; "Not now" skips it. The year is kept on the device, encrypted, and never sent anywhere. Until it is answered the game treats the player as a child. It decides only two things: from 13 a player can type their own name, and from 18 the ads may be personalised (see below). Settings shows the age group; a younger one can be chosen at any time, an older one only after a grown-up answers a question.
+At the second start the game asks once for the player's year of birth; "Not now" skips it. The year is kept on the device, encrypted, and never sent anywhere. Until it is answered the game treats the player as a child. It decides three things: from 13 a player can type their own name; from 13 (since version 0.5.0) a player can write and read typed messages; and from 18 the ads may be personalised (see below). Settings shows the age group; a younger one can be chosen at any time, an older one only after a grown-up answers a question.
 
 ## Ads
 
@@ -38,9 +38,19 @@ Without Google Play services or an internet connection, or when consent is refus
 
 A portal opens only when a player holds a finger on the room's floor. Portals link only to phones and tablets nearby whose players opened a portal too. While they are linked, the game sends to those devices:
 
-- **A first name** shown on their portal. The game picks a random first name from its own list; a player can draw another one in Settings. A player aged 13 or over (by the year of birth below) can also type one there (letters only, at most 12, filtered). The device's own name is never sent.
+- **A first name** shown on their portal. The game picks a random first name from its own list; a player can draw another one in Settings. A player aged 13 or over (by the year of birth below) can also type one there (letters only, at most 12; checked as typed messages are, see below). The device's own name is never sent.
 - **An id and a colour** for the device. The id is made from the device's Android ID by a one-way calculation: it can't be turned back into the Android ID, stays the same after reinstalling the game, and is not linked to the person. It is not a hardware id.
-- **A TraBluey**, when the player sends one: its colour, shape, size, voice, made-up name, coloured spots and the list of the ids of the devices it has visited. The device that receives it keeps it. It can carry a message the player picked from the game's own list (such as "Good night!"); nobody can write their own words.
+- **A TraBluey**, when the player sends one: its colour, shape, size, voice, made-up name, coloured spots and the list of the ids of the devices it has visited. The device that receives it keeps it. It can carry one message for each trip: one the player picked from the game's own list (such as "Good night!") or, since version 0.5.0, one the player typed (see "Typed messages").
+
+### Typed messages (since version 0.5.0)
+
+Players aged 13 or over (by the year of birth above) can type a short message for a TraBluey's next trip: at most 30 characters, letters and a few numbers, never more than two digits in a row. The game checks it against a list of bad words before it is sent, and again on every device before it is shown. The list covers English and several other languages, but not messages written in Japanese, Korean or Chinese letters: those are not checked for bad words. No person reads a message first, and the filter can miss something.
+
+The message becomes part of that TraBluey. It travels with it to every device it visits, and players aged 13 or over there can read it; younger players, and players who gave no age, see no typed message. It can't be taken back once the TraBluey has left. Please never write a real name, an address or anything else private.
+
+A player can hide all messages from the device that sent one, or report the message as nasty, which also hides them.
+
+### How devices link
 
 Devices connect directly through Google Play services' Nearby Connections, Wi-Fi Direct, Bluetooth or the home Wi-Fi network, and every link is encrypted with a new key. Nothing is sent over the internet. Nearby Connections is provided by Google Play services, which Google operates under its [privacy policy](https://policies.google.com/privacy).
 
@@ -49,9 +59,9 @@ Devices connect directly through Google Play services' Nearby Connections, Wi-Fi
 The server lets TraBlueys travel far and come home to the device that made them, and protects them from players who misbehave. When the game is online it sends:
 
 - **The device's id** (described above) and a key the game made for this installation, which signs every message so nobody else can send in the device's name.
-- **Each TraBluey that arrives** through a portal: the same details the portal sent (colour, shape, made-up name, spots, ids of the devices it visited, the game's ready-made messages). The server keeps the newest copy, so a TraBluey can come home.
+- **Each TraBluey that arrives** through a portal: the same details the portal sent (colour, shape, made-up name, spots, ids of the devices it visited, and its messages, ready-made or typed). The server keeps the newest copy, so a TraBluey can come home.
 - **Which TraBlueys are on the device** (their ids), every 15 minutes while the game runs.
-- **A message a player blocked or reported as nasty**: which TraBluey brought it and on which trip, so a device reported by several others can be paused from journeys for 30 days.
+- **A message a player reported as nasty**: which TraBluey brought it, on which trip, and which device reported it. A device reported by three others is paused from journeys for 30 days, and its typed messages are hidden meanwhile. Reports that no other device joins can make the server ignore a device's reports for a while.
 - **That the game refused a word a player typed**, never the word itself: after the third time in 30 days the device is paused from journeys for 30 days.
 
 **Roughly where:** the server looks up the internet address of the device reporting a hop in a table of areas about 30 km across, keeps only the area, and forgets the address. No internet address is stored or logged. The game never asks for, reads or sends the device's location. The table comes from [IP Geolocation by DB-IP](https://db-ip.com) (CC BY 4.0).
@@ -68,7 +78,7 @@ Our server and Google's ads are separate: neither receives what the other does f
 
 ## How long, and deleting it
 
-- Anything the server has not heard about for six months is deleted: a TraBluey nobody reported, a device that has not been online. Blocked or reported messages and refused words are forgotten after 30 days.
+- Anything the server has not heard about for six months is deleted: a TraBluey nobody reported, a device that has not been online. Reports are forgotten after 60 days, refused words after 30 days. A typed message is kept as long as the TraBluey that carries it.
 - To have a device's data deleted at once, in Settings tap "Delete" beside "Travel data" (a grown-up answers a question first): its data, its key and the copies of the TraBlueys it made are deleted, and its id is removed from every other TraBluey's record on the server. Copies on other players' devices can't be reached by us; the id in them says nothing about the person.
 - Uninstalling the game deletes everything on the device. TraBlueys out travelling can still come home to it later on the same device.
 
