@@ -1,5 +1,7 @@
 # TraBluey privacy policy
 
+The game's website: [trabluey.com](https://trabluey.com)
+
 Effective 24 December 2026 · applies to TraBluey for Android 0.4.0 and later until updated
 
 ## What TraBluey is
